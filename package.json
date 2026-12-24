@@ -72,7 +72,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@golevelup/ts-jest": "^3.0.1",
-    "@nestjs/cli": "^12.0.15",
+    "@nestjs/cli": "^12.1.0",
     "@nestjs/schematics": "^12.0.17",
     "@nestjs/testing": "^12.7.3",
     "@types/express": "^5.0.6",
@@ -101,7 +101,9 @@
     "protobufjs": "^7.6.6",
     "ws": "^8.22.1",
     "superagent/form-data": "^2.5.6",
-    "newrelic/@grpc/grpc-js": "^1.14.7"
+    "newrelic/@grpc/grpc-js": "^1.14.7",
+    "minimatch": "^11.0.10",
+    "glob": "^15.0.10"
   },
   "jest": {
     "moduleFileExtensions": [
